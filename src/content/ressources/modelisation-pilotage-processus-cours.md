@@ -1,6 +1,6 @@
 ---
-title: "Cours : modélisation et pilotage des processus"
-title_en: "Lecture: process modelling and management"
+title: "Cours · modélisation et pilotage des processus"
+title_en: "Lecture · process modelling and management"
 matiere: modelisation-pilotage-processus
 type: cours
 order: 1

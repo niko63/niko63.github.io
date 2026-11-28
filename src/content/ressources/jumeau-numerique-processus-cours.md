@@ -1,6 +1,6 @@
 ---
-title: "Cours : jumeau numérique et processus métiers"
-title_en: "Lecture: digital twin and business processes"
+title: "Cours · jumeau numérique et processus métiers"
+title_en: "Lecture · digital twin and business processes"
 matiere: jumeau-numerique-processus
 type: cours
 order: 1

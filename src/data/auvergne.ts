@@ -5,8 +5,8 @@ type Txt = { fr: string; en: string };
 
 export const auvergne = {
   intro: {
-    fr: 'Ce n’est pas un voyage : c’est d’où je viens. Quelques lieux, quelques images, et l’envie de vous donner envie d’y passer.',
-    en: 'This is not a trip: it is where I come from. A few places, a few pictures, and the hope that you will want to visit.',
+    fr: 'Ce n’est pas un voyage, c’est d’où je viens. Quelques lieux, quelques images, et l’envie de vous donner envie d’y passer.',
+    en: 'This is not a trip, it is where I come from. A few places, a few pictures, and the hope that you will want to visit.',
   } as Txt,
 
   // Texte personnel : un élément par paragraphe.
@@ -54,8 +54,8 @@ export const auvergne = {
     blazon: { fr: 'D’or au gonfanon de gueules, frangé de sinople.', en: 'Or, a gonfalon gules fringed vert.' } as Txt,
     paragraphs: [
       {
-        fr: 'Les comtes d’Auvergne portent un gonfanon, une bannière à longues franges, depuis au moins le XIIᵉ siècle. Son origine n’est pas tranchée : la bannière d’Eustache III de Boulogne, rapportée de la première croisade, ou celle de l’abbaye Saint-Géraud d’Aurillac. La région n’a pas de devise officielle.',
-        en: 'The counts of Auvergne have carried a gonfalon, a banner with long fringes, since at least the 12th century. Its origin is uncertain: the banner of Eustace III of Boulogne, brought back from the First Crusade, or that of the abbey of Saint-Géraud in Aurillac. The region has no official motto.',
+        fr: 'Les comtes d’Auvergne portent un gonfanon, une bannière à longues franges, depuis au moins le XIIᵉ siècle. Son origine n’est pas tranchée. La bannière d’Eustache III de Boulogne, rapportée de la première croisade, ou celle de l’abbaye Saint-Géraud d’Aurillac. La région n’a pas de devise officielle.',
+        en: 'The counts of Auvergne have carried a gonfalon, a banner with long fringes, since at least the 12th century. Its origin is uncertain. The banner of Eustace III of Boulogne, brought back from the First Crusade, or that of the abbey of Saint-Géraud in Aurillac. The region has no official motto.',
       },
     ] as Txt[],
     sources: [
@@ -73,8 +73,8 @@ export const auvergne = {
         {
           name: { fr: 'Le Puy-en-Velay', en: 'Le Puy-en-Velay' } as Txt,
           text: {
-            fr: 'Une ville posée sur des pitons volcaniques : la cathédrale, la statue Notre-Dame de France sur le rocher Corneille et le départ d’un grand chemin de Saint-Jacques.',
-            en: 'A city set among volcanic pinnacles: the cathedral, the Notre-Dame de France statue on the Corneille rock and the start of a major Way of St James route.',
+            fr: 'Une ville posée sur des pitons volcaniques, avec la cathédrale, la statue Notre-Dame de France sur le rocher Corneille et le départ d’un grand chemin de Saint-Jacques.',
+            en: 'A city set among volcanic pinnacles, with the cathedral, the Notre-Dame de France statue on the Corneille rock and the start of a major Way of St James route.',
           } as Txt,
         },
         {

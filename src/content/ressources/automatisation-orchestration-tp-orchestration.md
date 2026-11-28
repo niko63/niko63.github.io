@@ -1,6 +1,6 @@
 ---
-title: "TP : orchestration des processus"
-title_en: "Lab: process orchestration"
+title: "TP · orchestration des processus"
+title_en: "Lab · process orchestration"
 matiere: automatisation-orchestration
 type: tp
 order: 2

@@ -3,6 +3,9 @@ title: "Ma thèse"
 title_en: "My PhD thesis"
 summary: "Contribution au développement d'une méthodologie pour l'interopérabilité des entreprises (Université Bordeaux 1, 2007)."
 summary_en: "Contribution to the development of a methodology for enterprise interoperability (University of Bordeaux 1, 2007)."
+body_en:
+  - "This is my doctoral thesis, defended in 2007 at the University of Bordeaux 1."
+  - "It deals with enterprise interoperability, meaning the ability of companies to work together. It studies how decision makers from several companies can reach a joint decision, and proposes a methodology to put interoperability into practice."
 tags: ["Interopérabilité", "Thèse", "2007"]
 order: 2
 links:

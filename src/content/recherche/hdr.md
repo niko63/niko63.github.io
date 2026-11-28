@@ -3,6 +3,9 @@ title: "Mon HDR"
 title_en: "My habilitation"
 summary: "Formalisation et évaluation des exigences non fonctionnelles pour l'ingénierie des systèmes collaboratifs (Université de Montpellier, 2017)."
 summary_en: "Formalisation and evaluation of non-functional requirements for collaborative systems engineering (University of Montpellier, 2017)."
+body_en:
+  - "This is my habilitation thesis (habilitation à diriger des recherches), presented on 1 December 2017 at the University of Montpellier."
+  - "It brings together my work on enterprise interoperability, from the thesis to the evaluation of the interoperability requirement, approached through requirements engineering. It ends with a research programme on non-functional requirements."
 tags: ["Interopérabilité", "Exigences", "HDR", "2017"]
 order: 3
 links:

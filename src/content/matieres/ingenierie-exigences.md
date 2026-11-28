@@ -1,8 +1,8 @@
 ---
 title: "Ingénierie des exigences"
 title_en: "Requirements engineering"
-description: "Ingénierie système : l'ingénierie des exigences."
-description_en: "Systems engineering: requirements engineering."
+description: "L'ingénierie des exigences, une discipline de l'ingénierie système."
+description_en: "Requirements engineering, a systems engineering discipline."
 emoji: "📋"
 order: 5
 ---

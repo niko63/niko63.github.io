@@ -1,6 +1,6 @@
 ---
-title: "TP : automatisation des processus"
-title_en: "Lab: process automation"
+title: "TP · automatisation des processus"
+title_en: "Lab · process automation"
 matiere: automatisation-orchestration
 type: tp
 order: 1

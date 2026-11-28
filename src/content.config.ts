@@ -53,6 +53,8 @@ const recherche = defineCollection({
     title_en: z.string().optional(),
     summary: z.string(),
     summary_en: z.string().optional(),
+    // Corps de la page en anglais (un élément par paragraphe). À défaut, le texte français est affiché.
+    body_en: z.array(z.string()).optional(),
     tags: z.array(z.string()).default([]),
     order: z.number().default(100),
     links: z

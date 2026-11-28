@@ -18,7 +18,7 @@ interface Props {
 
 const { lang, title, description, path = '', indexed = true } = Astro.props;
 const fullTitle = title ? `${title} · ${SITE.name}` : SITE.name;
-const desc = description ?? SITE.tagline[lang];
+const desc = description || SITE.tagline[lang];
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const alt = (l: Lang) => `${base}/${l}/${path}`;
 const canonical = new URL(alt(lang), Astro.site);
@@ -39,6 +39,8 @@ const canonical = new URL(alt(lang), Astro.site);
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={desc} />
     <meta property="og:type" content="website" />
+    <meta property="og:image" content={new URL(asset('portrait.jpg'), Astro.site)} />
+    <meta name="twitter:card" content="summary" />
     <meta name="color-scheme" content="light dark" />
     {
       SITE.analytics.goatcounter && (

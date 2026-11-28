@@ -1,11 +1,11 @@
 ---
-title: "TD : ingénierie des exigences"
-title_en: "Tutorial: requirements engineering"
+title: "TD · ingénierie des exigences"
+title_en: "Tutorial · requirements engineering"
 matiere: ingenierie-exigences
 type: td
 order: 2
-description: "Fil rouge : l'assistant de stationnement automatique. Six exercices, du recueil des attentes à la traçabilité des exigences."
-description_en: "Common thread: the automatic parking assistant. Six exercises, from eliciting expectations to requirements traceability."
+description: "Fil rouge sur l'assistant de stationnement automatique. Six exercices, du recueil des attentes à la traçabilité des exigences."
+description_en: "Built around the automatic parking assistant. Six exercises, from eliciting expectations to requirements traceability."
 file: "/files/ingenierie-exigences/td.pdf"
 extras:
   - label: "Version anglaise (PDF)"
