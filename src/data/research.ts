@@ -79,8 +79,8 @@ export const research = {
   tool: {
     title: { fr: 'MSStudio, mon outil', en: 'MSStudio, my tool' } as Txt,
     text: {
-      fr: 'Une application web que je développe, qui réunit des notations de modélisation d’entreprise et la simulation à événements discrets. Elle sert la recherche, et aussi l’enseignement de ces matières.',
-      en: 'A web application I am developing, which brings together enterprise modelling notations and discrete-event simulation. It serves research, and also the teaching of these subjects.',
+      fr: 'Une application web que je développe, qui réunit des notations de modélisation d’entreprise et la simulation à événements discrets. Elle sert la recherche, et aussi l’enseignement de ces matières. Elle est en ligne, encore en développement.',
+      en: 'A web application I am developing, which brings together enterprise modelling notations and discrete-event simulation. It serves research, and also the teaching of these subjects. It is online, still under development.',
     } as Txt,
     slug: 'msstudio',
   },
