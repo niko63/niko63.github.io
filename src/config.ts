@@ -11,7 +11,10 @@ export const SITE = {
   analytics: { goatcounter: 'niko63' },
   // Mur d'expression (livre d'or). formUrl : lien du formulaire Google ; csvUrl : lien « Publier sur le Web » (CSV) de l'onglet public.
   // Laisse les deux vides tant que le formulaire n'existe pas : la page affiche alors « bientôt ».
-  guestbook: { formUrl: '', csvUrl: '' },
+  guestbook: {
+    formUrl: 'https://docs.google.com/forms/d/19KEmEtgOjTdreIivAmVLQjHGCd_VmwyMzT8Co7ZEexE/viewform',
+    csvUrl: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQEnSXekTVoUyvVVooWX0U8W7jqppsDvcS1ScJTgMoY0slCRMfNGaAZGjnAZxUtgJLSd44l5-b0oq7j/pub?gid=1842149601&single=true&output=csv',
+  },
   // Liens externes affichés dans le pied de page (supprime ceux dont tu ne veux pas).
   links: {
     github: 'https://github.com/niko63',
