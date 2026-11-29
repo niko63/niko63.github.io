@@ -62,6 +62,16 @@ const cards = [
     </ul>
   </section>
 
+  <section class="wrap py-6" aria-label={t(lang, 'guest.title')}>
+    <a href={href(lang, 'guestbook')} class="card flex flex-col gap-3 p-6 sm:flex-row sm:items-center sm:justify-between">
+      <span>
+        <span class="block text-xl font-semibold">💬 {t(lang, 'home.guest.title')}</span>
+        <span class="mt-1 block text-muted">{t(lang, 'home.guest.text')}</span>
+      </span>
+      <span class="inline-block shrink-0 rounded-lg bg-accent px-5 py-2.5 text-center font-semibold text-accent-fg">{t(lang, 'guest.write')}</span>
+    </a>
+  </section>
+
   {
     (latest.length > 0 || trip) && (
       <section class="wrap grid gap-8 py-10 lg:grid-cols-2">
