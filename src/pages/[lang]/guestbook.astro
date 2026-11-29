@@ -1,0 +1,83 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageTitle from '../../components/PageTitle.astro';
+import { LANGS, SITE, type Lang } from '../../config';
+import { t, localeTag } from '../../i18n/ui';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+const { formUrl, csvUrl } = SITE.guestbook;
+const ready = Boolean(formUrl && csvUrl);
+---
+
+<Base lang={lang} path="guestbook/" title={t(lang, 'guest.title')} indexed={false}>
+  <PageTitle title={t(lang, 'guest.title')} intro={t(lang, 'guest.intro')} />
+  <div class="wrap py-8">
+    {
+      ready ? (
+        <>
+          <p>
+            <a
+              href={formUrl}
+              rel="noopener"
+              class="inline-block rounded-lg bg-accent px-5 py-2.5 font-semibold text-accent-fg hover:opacity-90"
+            >
+              {t(lang, 'guest.write')}
+            </a>
+          </p>
+          <p id="guest-status" class="mt-8 text-muted" role="status">{t(lang, 'guest.loading')}</p>
+          <ul id="guest-list" class="mt-4 grid max-w-3xl gap-4"></ul>
+          <script
+            is:inline
+            define:vars={{ csvUrl, locale: localeTag[lang], emptyText: t(lang, 'guest.empty'), errorText: t(lang, 'guest.error') }}
+          >
+            function parseCSV(text) {
+              var rows = [], row = [], cell = '', q = false;
+              for (var i = 0; i < text.length; i++) {
+                var c = text[i];
+                if (q) {
+                  if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+                  else if (c === '"') q = false;
+                  else cell += c;
+                } else if (c === '"') q = true;
+                else if (c === ',') { row.push(cell); cell = ''; }
+                else if (c === '\n') { row.push(cell); rows.push(row); row = []; cell = ''; }
+                else if (c !== '\r') cell += c;
+              }
+              if (cell.length || row.length) { row.push(cell); rows.push(row); }
+              return rows;
+            }
+            var status = document.getElementById('guest-status');
+            var list = document.getElementById('guest-list');
+            fetch(csvUrl)
+              .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+              .then(function (txt) {
+                var rows = parseCSV(txt).filter(function (r) { return r.length >= 2 && (r[1] || '').trim() !== ''; });
+                if (rows.length && /^(nom|name|pseudo)/i.test(rows[0][0])) rows.shift();
+                if (!rows.length) { status.textContent = emptyText; return; }
+                status.remove();
+                rows.slice(0, 200).forEach(function (r) {
+                  var li = document.createElement('li');
+                  li.className = 'rounded-xl border border-line p-5';
+                  var p = document.createElement('p');
+                  p.className = 'whitespace-pre-line';
+                  p.textContent = r[1];
+                  var by = document.createElement('p');
+                  by.className = 'mt-2 text-sm text-muted';
+                  var d = r[2] ? new Date(r[2]) : null;
+                  var when = d && !isNaN(d) ? ' · ' + d.toLocaleDateString(locale) : '';
+                  by.textContent = (r[0] || '').trim() + when;
+                  li.appendChild(p); li.appendChild(by); list.appendChild(li);
+                });
+              })
+              .catch(function () { status.textContent = errorText; });
+          </script>
+        </>
+      ) : (
+        <p class="text-muted">{t(lang, 'guest.soon')}</p>
+      )
+    }
+  </div>
+</Base>

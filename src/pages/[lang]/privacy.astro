@@ -9,6 +9,7 @@ export function getStaticPaths() {
 }
 const lang = Astro.params.lang as Lang;
 const on = Boolean(SITE.analytics.goatcounter);
+const wall = Boolean(SITE.guestbook.formUrl);
 ---
 
 <Base lang={lang} path="privacy/" title={t(lang, 'footer.privacy')} indexed={false}>
@@ -31,6 +32,16 @@ const on = Boolean(SITE.analytics.goatcounter);
           ) : (
             <p>Aucune mesure d'audience n'est actuellement active.</p>
           )}
+          {wall && (
+            <>
+          <h2>Mur d'expression</h2>
+          <p>
+            Si vous laissez un message sur le mur, il passe par un formulaire Google : votre message, le pseudo que vous choisissez et la date sont enregistrés
+            dans une feuille que je consulte. Je relis chaque message avant de l'afficher ; seuls le pseudo, le message et la date deviennent publics.
+            N'indiquez ni nom de famille ni coordonnées si vous ne le souhaitez pas. Pour faire retirer un message, écrivez-moi et je le supprime.
+          </p>
+            </>
+          )}
           <p>Aucune publicité, aucun traceur tiers.</p>
         </article>
       ) : (
@@ -48,6 +59,16 @@ const on = Boolean(SITE.analytics.goatcounter);
             </>
           ) : (
             <p>No audience measurement is currently active.</p>
+          )}
+          {wall && (
+            <>
+          <h2>Guest wall</h2>
+          <p>
+            If you leave a message on the wall, it goes through a Google form: your message, the nickname you choose and the date are stored in a
+            spreadsheet that I read. I review each message before displaying it; only the nickname, the message and the date become public.
+            Do not include a family name or contact details unless you want to. To have a message removed, write to me and I will delete it.
+          </p>
+            </>
           )}
           <p>No advertising, no third-party trackers.</p>
         </article>

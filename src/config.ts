@@ -9,6 +9,9 @@ export const SITE = {
   // Mesure d'audience (GoatCounter, sans cookie). Colle ici le « code » choisi à l'inscription sur goatcounter.com
   // (ex. 'niko63' pour https://niko63.goatcounter.com). Laisse vide pour désactiver tout suivi.
   analytics: { goatcounter: 'niko63' },
+  // Mur d'expression (livre d'or). formUrl : lien du formulaire Google ; csvUrl : lien « Publier sur le Web » (CSV) de l'onglet public.
+  // Laisse les deux vides tant que le formulaire n'existe pas : la page affiche alors « bientôt ».
+  guestbook: { formUrl: '', csvUrl: '' },
   // Liens externes affichés dans le pied de page (supprime ceux dont tu ne veux pas).
   links: {
     github: 'https://github.com/niko63',
