@@ -20,16 +20,22 @@ summary: "Une boucle dans le Sud des États-Unis, des plantations et des bayous 
 summary_en: "A loop through the American South, from Louisiana plantations and bayous to Memphis, Nashville and Atlanta, ending in New Orleans."
 cover: "/voyages/boucle-sud/cover.jpg"
 gallery:
-  - { src: "/voyages/boucle-sud/alligator.jpg", alt: "Un alligator dans le bayou", alt_en: "An alligator in the bayou" }
   - { src: "/voyages/boucle-sud/maison-bayou.jpg", alt: "Une maison sur l’eau dans le bayou", alt_en: "A house on the water in the bayou" }
-  - { src: "/voyages/boucle-sud/plantation.jpg", alt: "Une plantation sous les chênes", alt_en: "A plantation under the oaks" }
+  - { src: "/voyages/boucle-sud/alligator.jpg", alt: "Un alligator dans le bayou", alt_en: "An alligator in the bayou" }
   - { src: "/voyages/boucle-sud/natchez-fleuve.jpg", alt: "Le Mississippi et son pont à Natchez", alt_en: "The Mississippi and its bridge at Natchez" }
   - { src: "/voyages/boucle-sud/natchez-bateau.jpg", alt: "Un bateau à aubes sur le Mississippi", alt_en: "A paddle steamer on the Mississippi" }
-  - { src: "/voyages/boucle-sud/natchez-eglise.jpg", alt: "Une église en briques à Natchez", alt_en: "A brick church in Natchez" }
+  - { src: "/voyages/boucle-sud/graceland.jpg", alt: "Graceland, la maison d’Elvis Presley à Memphis", alt_en: "Graceland, Elvis Presley’s home in Memphis" }
   - { src: "/voyages/boucle-sud/memphis-pyramide.jpg", alt: "La pyramide de Memphis", alt_en: "The Memphis pyramid" }
+  - { src: "/voyages/boucle-sud/nashville-broadway.jpg", alt: "Broadway, au cœur de Nashville, la nuit", alt_en: "Broadway in downtown Nashville at night" }
   - { src: "/voyages/boucle-sud/opry.jpg", alt: "Le Grand Ole Opry à Nashville", alt_en: "The Grand Ole Opry in Nashville" }
-  - { src: "/voyages/boucle-sud/jack-daniels.jpg", alt: "La distillerie Jack Daniel’s à Lynchburg", alt_en: "The Jack Daniel’s distillery in Lynchburg" }
-  - { src: "/voyages/boucle-sud/mobile.jpg", alt: "Les gratte-ciel de Mobile sous l’orage", alt_en: "Mobile’s skyline under a storm" }
-  - { src: "/voyages/boucle-sud/shotgun-house.jpg", alt: "Une maison colorée de La Nouvelle-Orléans", alt_en: "A colourful house in New Orleans" }
-  - { src: "/voyages/boucle-sud/cimetiere.jpg", alt: "Un cimetière de La Nouvelle-Orléans", alt_en: "A New Orleans cemetery" }
+  - { src: "/voyages/boucle-sud/jack-daniels-statue.jpg", alt: "La statue de Jack Daniel à Lynchburg", alt_en: "The statue of Jack Daniel in Lynchburg" }
+  - { src: "/voyages/boucle-sud/jack-daniels.jpg", alt: "La distillerie Jack Daniel’s", alt_en: "The Jack Daniel’s distillery" }
+  - { src: "/voyages/boucle-sud/aquarium.jpg", alt: "Un requin-baleine à l’aquarium d’Atlanta", alt_en: "A whale shark at the Georgia Aquarium in Atlanta" }
+  - { src: "/voyages/boucle-sud/coca-cola.jpg", alt: "Le musée World of Coca-Cola à Atlanta", alt_en: "The World of Coca-Cola museum in Atlanta" }
+  - { src: "/voyages/boucle-sud/mlk-maison.jpg", alt: "La maison natale de Martin Luther King à Atlanta", alt_en: "Martin Luther King’s birth home in Atlanta" }
+  - { src: "/voyages/boucle-sud/ebenezer.jpg", alt: "L’église baptiste Ebenezer à Atlanta", alt_en: "Ebenezer Baptist Church in Atlanta" }
+  - { src: "/voyages/boucle-sud/bourbon-street.jpg", alt: "Bourbon Street au Quartier français", alt_en: "Bourbon Street in the French Quarter" }
+  - { src: "/voyages/boucle-sud/cathedrale-saint-louis.jpg", alt: "La cathédrale Saint-Louis de nuit", alt_en: "St. Louis Cathedral at night" }
+  - { src: "/voyages/boucle-sud/tramway.jpg", alt: "Un tramway de La Nouvelle-Orléans", alt_en: "A New Orleans streetcar" }
+  - { src: "/voyages/boucle-sud/cimetiere-lafayette.jpg", alt: "Les tombes du cimetière Lafayette", alt_en: "The tombs of Lafayette Cemetery" }
 ---
