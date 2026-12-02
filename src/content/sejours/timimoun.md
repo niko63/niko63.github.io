@@ -5,7 +5,8 @@ coords: [0.23, 29.26]
 order: 70
 # duration: "3 jours"
 # duration_en: "3 days"
-# summary: "Une phrase sur ce séjour."
+summary: "Timimoun, l’« oasis rouge » du Gourara, aux portes du Grand Erg occidental : palmeraie, bâtisses en terre rouge et dunes à perte de vue."
+summary_en: "Timimoun, the “red oasis” of the Gourara, at the edge of the Western Grand Erg: palm grove, red earth buildings and dunes as far as the eye can see."
 cover: "/voyages/timimoun/oasis-dunes.jpg"
 gallery:
   - { src: "/voyages/timimoun/coucher-palmier.jpg", alt: "Coucher de soleil derrière un palmier", alt_en: "Sunset behind a palm tree" }
