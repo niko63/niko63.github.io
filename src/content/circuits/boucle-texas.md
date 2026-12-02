@@ -18,21 +18,23 @@ summary_en: "A loop through Texas, from Dallas to Fort Worth via Houston, Galves
 cover: "/voyages/boucle-texas/cover.jpg"
 gallery:
   - { src: "/voyages/boucle-texas/dallas-bishop-arts.jpg", alt: "Le Bishop Arts District à Dallas", alt_en: "The Bishop Arts District in Dallas" }
-  - { src: "/voyages/boucle-texas/dallas-chevaux-bronze.jpg", alt: "Des chevaux en bronze près de Dallas", alt_en: "Bronze horses near Dallas" }
+  - { src: "/voyages/boucle-texas/dallas-pioneer-plaza.jpg", alt: "Pioneer Plaza à Dallas, un cow-boy et ses longhorns en bronze", alt_en: "Pioneer Plaza in Dallas, a bronze cowboy and his longhorns" }
   - { src: "/voyages/boucle-texas/houston-space-center.jpg", alt: "Rocket Park au Space Center de Houston", alt_en: "Rocket Park at Space Center Houston" }
-  - { src: "/voyages/boucle-texas/houston-nuit.jpg", alt: "Les gratte-ciel de Houston au crépuscule", alt_en: "Houston’s skyscrapers at dusk" }
+  - { src: "/voyages/boucle-texas/houston-centre-historique.jpg", alt: "Un quartier historique du centre de Houston", alt_en: "A historic district of downtown Houston" }
   - { src: "/voyages/boucle-texas/galveston-pleasure-pier.jpg", alt: "Le Pleasure Pier de Galveston", alt_en: "Galveston’s Pleasure Pier" }
+  - { src: "/voyages/boucle-texas/galveston-plage.jpg", alt: "La plage et la jetée de Galveston", alt_en: "The beach and the pier at Galveston" }
+  - { src: "/voyages/boucle-texas/san-antonio-alamo.jpg", alt: "Fort Alamo à San Antonio", alt_en: "The Alamo in San Antonio" }
   - { src: "/voyages/boucle-texas/san-antonio-riverwalk.jpg", alt: "Le River Walk de San Antonio", alt_en: "The San Antonio River Walk" }
-  - { src: "/voyages/boucle-texas/san-antonio-riverwalk-2.jpg", alt: "Le canal du River Walk", alt_en: "The River Walk canal" }
-  - { src: "/voyages/boucle-texas/san-antonio-spurs.jpg", alt: "Un match des Spurs au Frost Bank Center de San Antonio", alt_en: "A Spurs game at the Frost Bank Center in San Antonio" }
   - { src: "/voyages/boucle-texas/san-antonio-market-square.jpg", alt: "Le marché mexicain de Market Square", alt_en: "The Mexican market at Market Square" }
+  - { src: "/voyages/boucle-texas/san-antonio-spurs.jpg", alt: "Un match des Spurs au Frost Bank Center de San Antonio", alt_en: "A Spurs game at the Frost Bank Center in San Antonio" }
   - { src: "/voyages/boucle-texas/bandera.jpg", alt: "La rue principale de Bandera", alt_en: "Bandera’s main street" }
   - { src: "/voyages/boucle-texas/austin-capitole.jpg", alt: "Le Capitole du Texas à Austin", alt_en: "The Texas State Capitol in Austin" }
-  - { src: "/voyages/boucle-texas/austin-rotonde.jpg", alt: "La rotonde du Capitole", alt_en: "The Capitol rotunda" }
   - { src: "/voyages/boucle-texas/austin-skyline.jpg", alt: "Les gratte-ciel d’Austin depuis le pont", alt_en: "Austin’s skyline from the bridge" }
   - { src: "/voyages/boucle-texas/waco-pont.jpg", alt: "Le pont suspendu de Waco", alt_en: "The Waco Suspension Bridge" }
   - { src: "/voyages/boucle-texas/waco-longhorns.jpg", alt: "Les longhorns en bronze à Waco", alt_en: "The bronze longhorns in Waco" }
   - { src: "/voyages/boucle-texas/waco-silos.jpg", alt: "Les silos de Magnolia à Waco", alt_en: "The Magnolia Silos in Waco" }
-  - { src: "/voyages/boucle-texas/fort-worth-diligence.jpg", alt: "Une calèche dans les Stockyards de Fort Worth", alt_en: "A carriage in the Fort Worth Stockyards" }
+  - { src: "/voyages/boucle-texas/fort-worth-stockyards.jpg", alt: "Les Stockyards de Fort Worth", alt_en: "The Fort Worth Stockyards" }
+  - { src: "/voyages/boucle-texas/fort-worth-diligence.jpg", alt: "Une calèche dans les Stockyards", alt_en: "A carriage in the Stockyards" }
+  - { src: "/voyages/boucle-texas/fort-worth-tribunal.jpg", alt: "Le tribunal du comté de Tarrant à Fort Worth", alt_en: "The Tarrant County Courthouse in Fort Worth" }
   - { src: "/voyages/boucle-texas/fort-worth-coliseum.jpg", alt: "Le Cowtown Coliseum et son rodéo", alt_en: "The Cowtown Coliseum and its rodeo" }
 ---
