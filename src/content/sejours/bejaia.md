@@ -1,8 +1,8 @@
 ---
 title: "Béjaïa"
 pays: algerie
-coords: [5.08, 36.75]
-order: 50
+coords: [5.06, 36.75]
+order: 20
 # duration: "3 jours"
 # duration_en: "3 days"
 summary: "Béjaïa, entre mer turquoise, falaises du Gouraya, cascades et forêts de Kabylie."
