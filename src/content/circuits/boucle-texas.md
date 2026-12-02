@@ -24,6 +24,7 @@ gallery:
   - { src: "/voyages/boucle-texas/galveston-pleasure-pier.jpg", alt: "Le Pleasure Pier de Galveston", alt_en: "Galveston’s Pleasure Pier" }
   - { src: "/voyages/boucle-texas/san-antonio-riverwalk.jpg", alt: "Le River Walk de San Antonio", alt_en: "The San Antonio River Walk" }
   - { src: "/voyages/boucle-texas/san-antonio-riverwalk-2.jpg", alt: "Le canal du River Walk", alt_en: "The River Walk canal" }
+  - { src: "/voyages/boucle-texas/san-antonio-spurs.jpg", alt: "Un match des Spurs au Frost Bank Center de San Antonio", alt_en: "A Spurs game at the Frost Bank Center in San Antonio" }
   - { src: "/voyages/boucle-texas/san-antonio-market-square.jpg", alt: "Le marché mexicain de Market Square", alt_en: "The Mexican market at Market Square" }
   - { src: "/voyages/boucle-texas/bandera.jpg", alt: "La rue principale de Bandera", alt_en: "Bandera’s main street" }
   - { src: "/voyages/boucle-texas/austin-capitole.jpg", alt: "Le Capitole du Texas à Austin", alt_en: "The Texas State Capitol in Austin" }
