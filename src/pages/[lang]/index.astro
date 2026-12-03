@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Flag from '../../components/Flag.astro';
 import { LANGS, SITE, type Lang } from '../../config';
-import { href, pick, t } from '../../i18n/ui';
+import { formatDate, href, pick, t } from '../../i18n/ui';
 import { getCircuits, getMatieres, getPays, getRessources, getSejours } from '../../lib/content';
 
 export function getStaticPaths() {
@@ -87,6 +87,8 @@ const cards = [
                       <span>
                         <span class="font-medium">{pick(r.data, 'title', lang)}</span>
                         {m && <span class="block text-sm text-muted">{pick(m.data, 'title', lang)}</span>}
+                        {pick(r.data, 'description', lang) && <span class="mt-1 line-clamp-2 text-sm text-muted">{pick(r.data, 'description', lang)}</span>}
+                        <span class="mt-1 block text-xs text-muted">{t(lang, 'res.updated')} {formatDate(r.data.updated!, lang)}</span>
                       </span>
                       <span class="chip shrink-0">{t(lang, `type.${r.data.type}` as 'type.cours')}</span>
                     </a>
