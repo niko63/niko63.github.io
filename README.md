@@ -1,7 +1,7 @@
 # Mon site personnel
 
 Site statique, bilingue (français / anglais), avec thème clair/sombre automatique.
-Technologies : **Astro** + **TypeScript** + **Tailwind CSS**. Pas de base de données, pas de serveur : le site est composé de fichiers simples, donc très difficile à pirater et gratuit à héberger.
+Technologies : **Astro** + **TypeScript** + **Tailwind CSS**. Pas de base de données ni de serveur à gérer : le site est composé de fichiers statiques, gratuits à héberger. Deux services externes le complètent : un formulaire Google (mur d'expression) et GoatCounter (mesure d'audience).
 
 ## Ce qu'il y a dans le site
 
@@ -11,7 +11,10 @@ Technologies : **Astro** + **TypeScript** + **Tailwind CSS**. Pas de base de don
 | Présentation | `/fr/about/` | Texte libre, à écrire dans `src/pages/[lang]/about.astro` |
 | Travail | `/fr/work/` | Enseignement (matières → cours / TD / TP) et recherche (MSStudio, liens HAL) |
 | Voyages | `/fr/travel/` | Carte du monde interactive, compteurs, pays par continent, séjours, circuits, galeries photo |
-| Folie | `/fr/fun/` | Jeux et surprises (essaie le code Konami !) |
+| Auvergne | `/fr/auvergne/` | Mes racines, des lieux à voir et des photos |
+| Fun | `/fr/fun/` | Ce qui ne va nulle part ailleurs : articles sur le jeu vidéo, plongée, parapente |
+| Mur | `/fr/guestbook/` | Mur d'expression : messages envoyés par un formulaire Google, publiés après relecture |
+| Confidentialité | `/fr/privacy/` | Mesure d'audience et traitement des messages du mur |
 | Recherche | `/fr/search/` | Recherche dans tout le site (disponible après `npm run build`) |
 
 ## Installer et lancer sur ton ordinateur
@@ -77,7 +80,9 @@ Ajoute `draft: true` dans l'en-tête de la fiche : elle n'apparaît plus sur le 
 - **Couleurs** : `src/styles/global.css` (variables `--accent`, `--bg`… en haut du fichier, une série pour le clair, une pour le sombre)
 - **Portrait de la page Présentation** : remplace le bloc marqué par un commentaire dans `src/pages/[lang]/about.astro`
 - **Logo / icône** : remplace `public/favicon.svg` (le « N » actuel est provisoire) et le carré d'initiale dans `src/components/Header.astro`
-- **Page Folie** : listes d'excuses et de résultats du dé en haut de `src/pages/[lang]/fun.astro`
+- **Page Fun** : `src/pages/[lang]/fun.astro` (un bloc `<section>` par élément)
+- **Page Auvergne** : textes dans `src/data/auvergne.ts`, photos dans `public/auvergne/`
+- **Mur d'expression et mesure d'audience** : `guestbook` et `analytics` dans `src/config.ts`
 - **Menu** : liste `items` dans `src/components/Header.astro`
 
 ## Mettre sur Git / GitHub
@@ -114,7 +119,7 @@ Pas de HTTPS à configurer, aucune ouverture de ta box : tout est géré par Git
 
 ## Sécurité et accessibilité
 
-- Site 100 % statique : aucune base de données, aucun formulaire, aucun cookie, aucun traceur.
+- Site statique : pas de base de données ni de cookie déposé par le site. Le mur passe par un formulaire Google, et l'audience est mesurée avec GoatCounter (sans cookie). Voir la page Confidentialité.
 - Accessibilité (principes du RGAA / WCAG, les règles françaises et internationales d'accessibilité web) : lien « aller au contenu », navigation au clavier avec focus visible, contrastes vérifiés dans les deux thèmes, textes alternatifs sur les images, langue de page déclarée, animations désactivées si l'appareil demande moins de mouvement.
 - **À faire de ton côté** : décris toujours tes photos dans `alt:`, et garde des titres de PDF explicites.
 
