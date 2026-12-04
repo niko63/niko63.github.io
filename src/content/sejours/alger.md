@@ -51,4 +51,26 @@ gallery:
   - { src: "/voyages/alger/casbah-porte.jpg", alt: "Porte et peinture murale", alt_en: "Door and mural" }
   - { src: "/voyages/alger/casbah-ruelle.jpg", alt: "Ruelle de la Casbah", alt_en: "Casbah alley" }
   - { src: "/voyages/alger/casbah-fresque.jpg", alt: "Fresque aux couleurs du drapeau", alt_en: "Mural in the colours of the flag" }
+  - { src: "/voyages/alger/maqam-jardin.jpg", alt: "Le Sanctuaire du Martyr dominant les jardins", alt_en: "The Martyrs' Memorial above the gardens" }
+  - { src: "/voyages/alger/maqam-loin.jpg", alt: "Le Sanctuaire du Martyr vu de la route", alt_en: "The Martyrs' Memorial seen from the road" }
+  - { src: "/voyages/alger/vue-port.jpg", alt: "Le port depuis les hauteurs du centre", alt_en: "The harbour from the heights of downtown" }
+  - { src: "/voyages/alger/port-alger.jpg", alt: "Le port d'Alger sous un ciel gris", alt_en: "The port of Algiers under a grey sky" }
+  - { src: "/voyages/alger/rue-arcades-2013.jpg", alt: "Arcades du front de mer", alt_en: "Seafront arcades" }
+  - { src: "/voyages/alger/immeubles-bleus.jpg", alt: "Immeubles aux volets bleus", alt_en: "Buildings with blue shutters" }
+  - { src: "/voyages/alger/na-statue.jpg", alt: "Statue devant Notre-Dame d'Afrique", alt_en: "Statue in front of Notre-Dame d'Afrique" }
+  - { src: "/voyages/alger/na-interieur.jpg", alt: "Abside de Notre-Dame d'Afrique", alt_en: "Apse of Notre-Dame d'Afrique" }
+  - { src: "/voyages/alger/facade-mosquee.jpg", alt: "Façade aux arcs outrepassés", alt_en: "Façade with horseshoe arches" }
+  - { src: "/voyages/alger/casbah-ruelle-2013.jpg", alt: "Ruelle de la Casbah", alt_en: "Casbah alley" }
+  - { src: "/voyages/alger/casbah-porte-2013.jpg", alt: "Porte sculptée de la Casbah", alt_en: "Carved door in the Casbah" }
+  - { src: "/voyages/alger/casbah-mur-peint.jpg", alt: "Peinture murale dans la Casbah", alt_en: "Mural in the Casbah" }
+  - { src: "/voyages/alger/cour-musee.jpg", alt: "Cour intérieure aux arcades", alt_en: "Arcaded inner courtyard" }
+  - { src: "/voyages/alger/cour-blanche.jpg", alt: "Cour blanche et zelliges", alt_en: "White courtyard and zellige tiles" }
+  - { src: "/voyages/alger/coupole.jpg", alt: "Coupole ouvragée", alt_en: "Ornate dome" }
+  - { src: "/voyages/alger/plafond-peint.jpg", alt: "Plafond peint", alt_en: "Painted ceiling" }
+  - { src: "/voyages/alger/fenetre.jpg", alt: "Fenêtre en arc outrepassé", alt_en: "Horseshoe-arch window" }
+  - { src: "/voyages/alger/lampes.jpg", alt: "Lampes en cuivre et cuir", alt_en: "Copper and leather lamps" }
+  - { src: "/voyages/alger/chasse-doree.jpg", alt: "Reliquaire doré", alt_en: "Gilded reliquary" }
+  - { src: "/voyages/alger/jardin-pont.jpg", alt: "Pont de pierre envahi par la végétation", alt_en: "Stone bridge overgrown with greenery" }
+  - { src: "/voyages/alger/escalier-jardin.jpg", alt: "Escalier dans le jardin", alt_en: "Garden staircase" }
+  - { src: "/voyages/alger/allee-arbres.jpg", alt: "Allée de ficus géants", alt_en: "Avenue of giant ficus trees" }
 ---
