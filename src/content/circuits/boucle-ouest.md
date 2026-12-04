@@ -41,4 +41,11 @@ gallery:
   - { src: "/voyages/boucle-ouest/venice-plage.jpg", alt: "Un poste de secours sur la plage de Venice", alt_en: "A lifeguard tower on Venice Beach" }
   - { src: "/voyages/boucle-ouest/san-diego-balboa.jpg", alt: "Balboa Park à San Diego", alt_en: "Balboa Park in San Diego" }
   - { src: "/voyages/boucle-ouest/san-diego-old-town.jpg", alt: "Un chariot fleuri dans la vieille ville de San Diego", alt_en: "A flower-covered wagon in San Diego’s Old Town" }
+  - { src: "/voyages/boucle-ouest/joshua-tree-rochers.jpg", alt: "Un arbre de Josué au pied d’un amas de rochers, à Joshua Tree", alt_en: "A Joshua tree at the foot of a rock pile in Joshua Tree" }
+  - { src: "/voyages/boucle-ouest/grand-canyon-vue.jpg", alt: "Les buttes du Grand Canyon vues du bord sud", alt_en: "The buttes of the Grand Canyon seen from the South Rim" }
+  - { src: "/voyages/boucle-ouest/mine-mojave.jpg", alt: "Vestiges d’une ancienne mine sur une colline du désert", alt_en: "Remains of an old mine on a desert hillside" }
+  - { src: "/voyages/boucle-ouest/ford-anglia.jpg", alt: "La Ford Anglia volante, dans une exposition Harry Potter", alt_en: "The flying Ford Anglia in a Harry Potter exhibit" }
+  - { src: "/voyages/boucle-ouest/vegas-statue.jpg", alt: "Une statue antique dans une galerie marchande de Las Vegas", alt_en: "An ancient-style statue in a Las Vegas shopping arcade" }
+  - { src: "/voyages/boucle-ouest/the-grove.jpg", alt: "L’enseigne de The Grove, centre commercial de Los Angeles", alt_en: "The sign of The Grove, a Los Angeles shopping center" }
+  - { src: "/voyages/boucle-ouest/pico-house.jpg", alt: "La Pico House, sur la place d’Olvera Street à Los Angeles", alt_en: "The Pico House on the Olvera Street plaza in Los Angeles" }
 ---
