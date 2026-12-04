@@ -18,6 +18,7 @@ gallery:
   - { src: "/voyages/valladolid/catrina.jpg", alt: "Une Catrina, figure de la fête des morts", alt_en: "A Catrina, icon of the Day of the Dead" }
   - { src: "/voyages/valladolid/cenote-suytun-enseigne.jpg", alt: "L'entrée du cenote Suytun", alt_en: "The entrance to the Suytun cenote" }
   - { src: "/voyages/valladolid/cenote-suytun.jpg", alt: "Le cenote Suytun et ses eaux turquoise", alt_en: "The Suytun cenote and its turquoise water" }
-  - { src: "/voyages/valladolid/cenote-baignade.jpg", alt: "Baignade dans l'eau turquoise du cenote", alt_en: "Swimming in the turquoise water of the cenote" }
-  - { src: "/voyages/valladolid/cenote-eau-claire.jpg", alt: "Flotter dans l'eau claire du cenote", alt_en: "Floating in the clear cenote water" }
+  - { src: "/voyages/valladolid/cenote-oxman.jpg", alt: "Flotter dans le cenote Oxmán, à ciel ouvert", alt_en: "Floating in the open-air Oxmán cenote" }
+  - { src: "/voyages/valladolid/cenote-saut.jpg", alt: "Saut du haut de la falaise dans le cenote", alt_en: "Jumping off the cliff into the cenote" }
+  - { src: "/voyages/valladolid/cenote-liane.jpg", alt: "Balançoire à la liane au-dessus de l'eau", alt_en: "Swinging on a vine over the water" }
 ---
