@@ -16,8 +16,4 @@ gallery:
   - { src: "/voyages/puerto-morelos/artisanat.jpg", alt: "Un marché de souvenirs", alt_en: "A souvenir market" }
   - { src: "/voyages/puerto-morelos/frida.jpg", alt: "Une poupée Frida Kahlo dans une boutique", alt_en: "A Frida Kahlo doll in a shop" }
   - { src: "/voyages/puerto-morelos/crane-colore.jpg", alt: "Un crâne décoré façon calavera", alt_en: "A calavera-style decorated skull" }
-  - { src: "/voyages/puerto-morelos/tortue.jpg", alt: "Une tortue marine sous l'eau", alt_en: "A sea turtle underwater" }
-  - { src: "/voyages/puerto-morelos/raie.jpg", alt: "Une raie dans l'eau claire", alt_en: "A ray in the clear water" }
-  - { src: "/voyages/puerto-morelos/snorkeling.jpg", alt: "Snorkeling dans la mer turquoise", alt_en: "Snorkeling in the turquoise sea" }
-  - { src: "/voyages/puerto-morelos/snorkeling-2.jpg", alt: "Un moment de baignade au large", alt_en: "A swim offshore" }
 ---
