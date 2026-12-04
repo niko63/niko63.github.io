@@ -16,8 +16,8 @@ intro_en: "Cambodia is a kingdom in Southeast Asia, between Thailand, Laos and V
 fact: "Le drapeau du Cambodge est l'un des rares au monde à représenter un monument : le temple d'Angkor Vat."
 fact_en: "Cambodia's flag is one of the few in the world to feature a building: the temple of Angkor Wat."
 when: "Juin 2023"
-summary: "Une semaine au Cambodge en juin 2023 : Phnom Penh (Palais royal, pagode d'Argent, marché central, Wat Phnom) puis une excursion dans la campagne, entre temples de brique en ruine et villages sur pilotis."
-summary_en: "A week in Cambodia in June 2023: Phnom Penh (Royal Palace, Silver Pagoda, Central Market, Wat Phnom), then a day trip into the countryside, among ruined brick temples and stilt villages."
+summary: "Une semaine au Cambodge en juin 2023 : Phnom Penh (Palais royal, pagode d'Argent, marché central, Wat Phnom) puis une excursion dans un temple khmer à une heure de la capitale, entre ruines de brique, pagodes et villages sur pilotis."
+summary_en: "A week in Cambodia in June 2023: Phnom Penh (Royal Palace, Silver Pagoda, Central Market, Wat Phnom), then a day trip to a Khmer temple an hour from the capital, among brick ruins, pagodas and stilt villages."
 cover: "/voyages/cambodge/cover.jpg"
 gallery:
   - { src: "/voyages/cambodge/palais-salle-trone.jpg", alt: "La salle du trône du Palais royal de Phnom Penh", alt_en: "The Throne Hall of the Royal Palace in Phnom Penh" }
@@ -54,7 +54,7 @@ gallery:
   - { src: "/voyages/cambodge/colline-relief.jpg", alt: "Un fragment de linteau sculpté posé dans l'herbe", alt_en: "A carved lintel fragment lying in the grass" }
   - { src: "/voyages/cambodge/colline-tour-drapeaux.jpg", alt: "Une tour en briques ornée de drapeaux du Cambodge", alt_en: "A brick tower decorated with Cambodian flags" }
   - { src: "/voyages/cambodge/colline-ruines-mur.jpg", alt: "Des ruines de temple envahies par la végétation", alt_en: "Temple ruins overgrown with vegetation" }
-  - { src: "/voyages/cambodge/colline-vue-plaine.jpg", alt: "La plaine cambodgienne vue depuis la colline", alt_en: "The Cambodian plain seen from the hill" }
+  - { src: "/voyages/cambodge/colline-vue-plaine.jpg", alt: "La plaine cambodgienne vue depuis le temple sur sa colline", alt_en: "The Cambodian plain seen from the hilltop temple" }
   - { src: "/voyages/cambodge/colline-vue-village.jpg", alt: "Rizières et village vus d'en haut", alt_en: "Rice fields and a village seen from above" }
   - { src: "/voyages/cambodge/village-pilotis-maisons.jpg", alt: "Des maisons sur pilotis au bord de l'eau", alt_en: "Stilt houses at the water's edge" }
   - { src: "/voyages/cambodge/village-pilotis-lac.jpg", alt: "Cabanes sur pilotis et eaux brunes en crue", alt_en: "Stilt huts and brown floodwaters" }
