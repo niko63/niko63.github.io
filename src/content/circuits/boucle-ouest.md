@@ -25,7 +25,6 @@ gallery:
   - { src: "/voyages/boucle-ouest/oatman.jpg", alt: "La rue principale d’Oatman, sur la Route 66", alt_en: "Oatman’s main street on Route 66" }
   - { src: "/voyages/boucle-ouest/seligman-route66.jpg", alt: "Une boutique de la Route 66 à Seligman", alt_en: "A Route 66 shop in Seligman" }
   - { src: "/voyages/boucle-ouest/williams.jpg", alt: "L’enseigne de Williams, ville de la Route 66", alt_en: "The Williams sign, a Route 66 town" }
-  - { src: "/voyages/boucle-ouest/grand-canyon-2022.jpg", alt: "Le Grand Canyon en plein jour", alt_en: "The Grand Canyon in daylight" }
   - { src: "/voyages/boucle-ouest/grand-canyon-2017.jpg", alt: "Strates rouges du Grand Canyon (2017)", alt_en: "Red layers of the Grand Canyon (2017)" }
   - { src: "/voyages/boucle-ouest/grand-canyon-coucher.jpg", alt: "Le Grand Canyon au coucher du soleil", alt_en: "The Grand Canyon at sunset" }
   - { src: "/voyages/boucle-ouest/joshua-tree-skull-rock.jpg", alt: "Skull Rock, dans le parc national de Joshua Tree", alt_en: "Skull Rock in Joshua Tree National Park" }
