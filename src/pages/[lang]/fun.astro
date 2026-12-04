@@ -70,7 +70,8 @@ const dive = {
 // Plongée en cenote : photos dans public/fun/plongee-cenote/.
 const cenote = {
   title: { fr: 'Plongée en cenote', en: 'Cenote diving' }[lang],
-  sub: { fr: 'Mexique, Yucatán', en: 'Mexico, Yucatán' }[lang],
+  sub: { fr: 'Cenote Dos Ojos, Mexique', en: 'Dos Ojos cenote, Mexico' }[lang],
+  video: { fr: 'Dans la grotte, de la surface aux stalactites (25 s)', en: 'In the cave, from the surface to the stalactites (25 s)' }[lang],
   photos: [
     { src: 'fun/plongee-cenote/cenote-1.jpg', alt: { fr: 'Remontée à la surface dans l’eau turquoise d’un cenote', en: 'Surfacing in the turquoise water of a cenote' } },
     { src: 'fun/plongee-cenote/cenote-2.jpg', alt: { fr: 'Plongeurs et lampes dans un cenote', en: 'Divers and torches in a cenote' } },
@@ -146,6 +147,12 @@ const para = {
     <section class="card-box p-6" aria-labelledby="cenote">
       <h2 id="cenote" class="text-xl font-semibold">🤿 {cenote.title}</h2>
       <p class="mt-1 text-sm text-muted">{cenote.sub}</p>
+      <figure class="mt-4">
+        <video class="w-full max-w-3xl rounded-xl border border-line" controls preload="metadata" playsinline poster={asset('fun/plongee-cenote/poster.jpg')}>
+          <source src={asset('fun/plongee-cenote/plongee-cenote.mp4')} type="video/mp4" />
+        </video>
+        <figcaption class="mt-2 text-sm text-muted">{cenote.video}</figcaption>
+      </figure>
       <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {cenote.photos.map((p) => (
           <li>
