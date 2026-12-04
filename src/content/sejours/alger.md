@@ -51,5 +51,4 @@ gallery:
   - { src: "/voyages/alger/casbah-porte.jpg", alt: "Porte et peinture murale", alt_en: "Door and mural" }
   - { src: "/voyages/alger/casbah-ruelle.jpg", alt: "Ruelle de la Casbah", alt_en: "Casbah alley" }
   - { src: "/voyages/alger/casbah-fresque.jpg", alt: "Fresque aux couleurs du drapeau", alt_en: "Mural in the colours of the flag" }
-  - { src: "/voyages/alger/port.jpg", alt: "Le petit port de pêche", alt_en: "The small fishing harbour" }
 ---
