@@ -38,4 +38,12 @@ gallery:
   - { src: "/voyages/boucle-sud/cathedrale-saint-louis.jpg", alt: "La cathédrale Saint-Louis de nuit", alt_en: "St. Louis Cathedral at night" }
   - { src: "/voyages/boucle-sud/tramway.jpg", alt: "Un tramway de La Nouvelle-Orléans", alt_en: "A New Orleans streetcar" }
   - { src: "/voyages/boucle-sud/cimetiere-lafayette.jpg", alt: "Les tombes du cimetière Lafayette", alt_en: "The tombs of Lafayette Cemetery" }
+  - { src: "/voyages/boucle-sud/oak-alley-allee.jpg", alt: "Une allée de chênes centenaires menant à une plantation", alt_en: "An avenue of century-old oaks leading to a plantation" }
+  - { src: "/voyages/boucle-sud/oak-alley-brique.jpg", alt: "L’allée de briques sous les chênes d’une plantation", alt_en: "The brick path under a plantation’s oaks" }
+  - { src: "/voyages/boucle-sud/plantation-colonnes.jpg", alt: "Une grande maison de plantation aux colonnes blanches", alt_en: "A large plantation house with white columns" }
+  - { src: "/voyages/boucle-sud/nola-shotgun.jpg", alt: "Des maisons « shotgun » colorées à La Nouvelle-Orléans", alt_en: "Colorful shotgun houses in New Orleans" }
+  - { src: "/voyages/boucle-sud/nola-balcons.jpg", alt: "Une maison à balcons en fer forgé à La Nouvelle-Orléans", alt_en: "A house with wrought-iron balconies in New Orleans" }
+  - { src: "/voyages/boucle-sud/nola-tramway-rouge.jpg", alt: "Le tramway rouge devant un immeuble ancien", alt_en: "The red streetcar in front of an old building" }
+  - { src: "/voyages/boucle-sud/nola-garden-district.jpg", alt: "Une demeure blanche du Garden District", alt_en: "A white mansion in the Garden District" }
+  - { src: "/voyages/boucle-sud/baton-rouge-ponton.jpg", alt: "Coucher de soleil sur le Mississippi à Baton Rouge", alt_en: "Sunset over the Mississippi in Baton Rouge" }
 ---
