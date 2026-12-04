@@ -12,7 +12,7 @@ cover: "/voyages/puerto-morelos/cover.jpg"
 gallery:
   - { src: "/voyages/puerto-morelos/bateaux.jpg", alt: "Les barques de pêche du port", alt_en: "The port’s fishing boats" }
   - { src: "/voyages/puerto-morelos/phare-penche.jpg", alt: "Le phare penché de Puerto Morelos", alt_en: "The leaning lighthouse of Puerto Morelos" }
-  - { src: "/voyages/puerto-morelos/boutiques.jpg", alt: "Les boutiques d'artisanat du front de mer", alt_en: "The craft shops along the waterfront" }
+  - { src: "/voyages/puerto-morelos/phare-2025.jpg", alt: "Le phare et les chiffres 2025 sur le front de mer", alt_en: "The lighthouse and the 2025 numbers on the waterfront" }
   - { src: "/voyages/puerto-morelos/artisanat.jpg", alt: "Un marché de souvenirs", alt_en: "A souvenir market" }
   - { src: "/voyages/puerto-morelos/frida.jpg", alt: "Une poupée Frida Kahlo dans une boutique", alt_en: "A Frida Kahlo doll in a shop" }
   - { src: "/voyages/puerto-morelos/crane-colore.jpg", alt: "Un crâne décoré façon calavera", alt_en: "A calavera-style decorated skull" }
