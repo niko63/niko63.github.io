@@ -4,8 +4,8 @@ title_en: "Algiers"
 pays: algerie
 coords: [3.06, 36.75]
 order: 10
-duration: "Plusieurs séjours (2018-2024)"
-duration_en: "Several stays (2018-2024)"
+duration: "Plusieurs séjours"
+duration_en: "Several stays"
 summary: "Alger la blanche : façades haussmanniennes aux balcons de fer forgé, escaliers et places du centre, et la baie vue depuis les hauteurs."
 summary_en: "Algiers the White: Haussmann-style façades with wrought-iron balconies, staircases and squares downtown, and the bay seen from the heights."
 cover: "/voyages/alger/cover.jpg"
@@ -39,14 +39,14 @@ gallery:
   - { src: "/voyages/alger/hlm-colline.jpg", alt: "Grands immeubles sur la colline", alt_en: "Large housing blocks on the hillside" }
   - { src: "/voyages/alger/dome-quartier.jpg", alt: "Un dôme blanc au milieu des toits", alt_en: "A white dome among the rooftops" }
   - { src: "/voyages/alger/cote.jpg", alt: "La côte et la mer au loin", alt_en: "The coast and the sea in the distance" }
-  - { src: "/voyages/alger/palais-cour.jpg", alt: "Cour à arcades et faïences bleues", alt_en: "Arcaded courtyard with blue tiles" }
-  - { src: "/voyages/alger/palais-galerie.jpg", alt: "Galerie en bois sur la cour", alt_en: "Wooden gallery over the courtyard" }
+  - { src: "/voyages/alger/palais-cour.jpg", alt: "Bastion 23 : cour à arcades et faïences bleues", alt_en: "Bastion 23: arcaded courtyard with blue tiles" }
+  - { src: "/voyages/alger/palais-galerie.jpg", alt: "Bastion 23 : galerie en bois sur la cour", alt_en: "Bastion 23: wooden gallery over the courtyard" }
   - { src: "/voyages/alger/palais-etage.jpg", alt: "Colonnes torsadées et arcs à l'étage", alt_en: "Twisted columns and arches upstairs" }
   - { src: "/voyages/alger/palais-arche.jpg", alt: "Arche ouvrant sur le patio", alt_en: "Archway opening onto the patio" }
   - { src: "/voyages/alger/palais-porte.jpg", alt: "Porte en bois entourée de zelliges", alt_en: "Wooden door framed by zellige tiles" }
-  - { src: "/voyages/alger/palais-couloir.jpg", alt: "Couloir lumineux du palais", alt_en: "Bright corridor of the palace" }
-  - { src: "/voyages/alger/palais-plafond.jpg", alt: "Plafond peint", alt_en: "Painted ceiling" }
-  - { src: "/voyages/alger/terrasse-mer.jpg", alt: "Terrasse sur la mer et le port", alt_en: "Terrace over the sea and the harbour" }
+  - { src: "/voyages/alger/palais-couloir.jpg", alt: "Bastion 23 : couloir lumineux", alt_en: "Bastion 23: bright corridor" }
+  - { src: "/voyages/alger/palais-plafond.jpg", alt: "Bastion 23 : plafond peint", alt_en: "Bastion 23: painted ceiling" }
+  - { src: "/voyages/alger/terrasse-mer.jpg", alt: "Bastion 23 : terrasse sur la mer", alt_en: "Bastion 23: terrace over the sea" }
   - { src: "/voyages/alger/casbah-mur.jpg", alt: "Mur fleuri dans la Casbah", alt_en: "Flowered wall in the Casbah" }
   - { src: "/voyages/alger/casbah-porte.jpg", alt: "Porte et peinture murale", alt_en: "Door and mural" }
   - { src: "/voyages/alger/casbah-ruelle.jpg", alt: "Ruelle de la Casbah", alt_en: "Casbah alley" }
