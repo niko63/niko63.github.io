@@ -19,4 +19,10 @@ gallery:
   - { src: "/voyages/constantine/djemila-temple.jpg", alt: "Djémila : le temple de Septime Sévère", alt_en: "Djémila: the Temple of Septimius Severus" }
   - { src: "/voyages/constantine/djemila-colonnes.jpg", alt: "Djémila : colonnes du forum", alt_en: "Djémila: forum columns" }
   - { src: "/voyages/constantine/djemila-theatre.jpg", alt: "Djémila : le théâtre romain", alt_en: "Djémila: the Roman theatre" }
+  - { src: "/voyages/constantine/pont-nuit.jpg", alt: "Un pont suspendu illuminé à la tombée de la nuit", alt_en: "A suspension bridge lit up at dusk" }
+  - { src: "/voyages/constantine/ville-crepuscule.jpg", alt: "Les immeubles au bord des gorges et la passerelle", alt_en: "The buildings on the edge of the gorge and the footbridge" }
+  - { src: "/voyages/constantine/cascade-gorges.jpg", alt: "Une cascade dans les gorges au crépuscule", alt_en: "A waterfall in the gorge at dusk" }
+  - { src: "/voyages/constantine/mosquee-lustre.jpg", alt: "Les lustres et les stucs d’une mosquée de Constantine", alt_en: "The chandeliers and stucco of a mosque in Constantine" }
+  - { src: "/voyages/constantine/djemila-ruines.jpg", alt: "Les ruines de Djémila s’étendant sur la colline", alt_en: "The ruins of Djémila spreading across the hillside" }
+  - { src: "/voyages/constantine/djemila-arc.jpg", alt: "Un arc de triomphe romain à Djémila", alt_en: "A Roman triumphal arch at Djémila" }
 ---
