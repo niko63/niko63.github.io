@@ -22,4 +22,14 @@ gallery:
   - { src: "/voyages/new-york/brooklyn-bridge-pilier.jpg", alt: "Un pilier du pont de Brooklyn et les entrepôts en brique", alt_en: "A Brooklyn Bridge tower and the brick warehouses" }
   - { src: "/voyages/new-york/pont-manhattan.jpg", alt: "Le pont de Manhattan vu de Brooklyn", alt_en: "The Manhattan Bridge seen from Brooklyn" }
   - { src: "/voyages/new-york/stade-baseball.jpg", alt: "Un match de baseball au stade", alt_en: "A baseball game at the stadium" }
+  - { src: "/voyages/new-york/flatiron-taxis.jpg", alt: "Le Flatiron Building et les taxis jaunes", alt_en: "The Flatiron Building and the yellow cabs" }
+  - { src: "/voyages/new-york/west-village.jpg", alt: "Une rue tranquille du West Village", alt_en: "A quiet street in the West Village" }
+  - { src: "/voyages/new-york/escaliers-secours.jpg", alt: "Façades en brique et escaliers de secours", alt_en: "Brick facades and fire escapes" }
+  - { src: "/voyages/new-york/chelsea-market.jpg", alt: "Les allées de Chelsea Market", alt_en: "The aisles of Chelsea Market" }
+  - { src: "/voyages/new-york/high-line.jpg", alt: "La végétation de la High Line", alt_en: "The greenery of the High Line" }
+  - { src: "/voyages/new-york/chinatown.jpg", alt: "Une rue de Chinatown", alt_en: "A street in Chinatown" }
+  - { src: "/voyages/new-york/temple-chinatown.jpg", alt: "Un temple bouddhiste de Chinatown", alt_en: "A Buddhist temple in Chinatown" }
+  - { src: "/voyages/new-york/confiserie.jpg", alt: "Les bonbons d’une confiserie de Manhattan", alt_en: "The candy wall of a Manhattan sweet shop" }
+  - { src: "/voyages/new-york/met-hall.jpg", alt: "Le grand hall du Metropolitan Museum", alt_en: "The Great Hall of the Metropolitan Museum" }
+  - { src: "/voyages/new-york/rue-eglise.jpg", alt: "Une avenue et son église un jour de marché de quartier", alt_en: "An avenue and its church on a neighborhood fair day" }
 ---

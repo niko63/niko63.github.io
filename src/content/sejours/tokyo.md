@@ -26,4 +26,10 @@ gallery:
   - { src: "/voyages/tokyo/gundam.jpg", alt: "Le Gundam géant d'Odaiba", alt_en: "The giant Gundam in Odaiba" }
   - { src: "/voyages/tokyo/nippon-tv-horloge.jpg", alt: "L'horloge de Miyazaki sur le siège de Nippon TV", alt_en: "The Miyazaki clock on the Nippon TV building" }
   - { src: "/voyages/tokyo/tokyo-tower.jpg", alt: "La Tokyo Tower", alt_en: "Tokyo Tower" }
+  - { src: "/voyages/tokyo/shibuya-carrefour-haut.jpg", alt: "Le carrefour de Shibuya vu d’en haut", alt_en: "The Shibuya crossing seen from above" }
+  - { src: "/voyages/tokyo/shibuya-nuit-rue.jpg", alt: "Les enseignes de Shibuya à la nuit tombée", alt_en: "Shibuya’s signs after dark" }
+  - { src: "/voyages/tokyo/shiba-jardin.jpg", alt: "Un coin de jardin près de la Tokyo Tower", alt_en: "A garden corner near Tokyo Tower" }
+  - { src: "/voyages/tokyo/odaiba-fuji-tv.jpg", alt: "Le siège de Fuji TV à Odaiba", alt_en: "The Fuji TV headquarters in Odaiba" }
+  - { src: "/voyages/tokyo/one-piece-store.jpg", alt: "Les affiches d’une boutique One Piece à Shibuya", alt_en: "The posters of a One Piece store in Shibuya" }
+  - { src: "/voyages/tokyo/ruelle-izakaya.jpg", alt: "Une ruelle d’izakaya et ses lanternes", alt_en: "An izakaya alley and its lanterns" }
 ---
