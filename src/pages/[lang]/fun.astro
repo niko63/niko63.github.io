@@ -67,6 +67,26 @@ const dive = {
   ].map((p) => ({ src: p.src, alt: p.alt[lang] })),
 };
 
+// Plongée en cenote : photos dans public/fun/plongee-cenote/.
+const cenote = {
+  title: { fr: 'Plongée en cenote', en: 'Cenote diving' }[lang],
+  sub: { fr: 'Mexique, Yucatán', en: 'Mexico, Yucatán' }[lang],
+  photos: [
+    { src: 'fun/plongee-cenote/cenote-1.jpg', alt: { fr: 'Remontée à la surface dans l’eau turquoise d’un cenote', en: 'Surfacing in the turquoise water of a cenote' } },
+    { src: 'fun/plongee-cenote/cenote-2.jpg', alt: { fr: 'Plongeurs et lampes dans un cenote', en: 'Divers and torches in a cenote' } },
+    { src: 'fun/plongee-cenote/cenote-3.jpg', alt: { fr: 'Selfie sous l’eau avec masque et détendeur', en: 'Underwater selfie with mask and regulator' } },
+    { src: 'fun/plongee-cenote/cenote-4.jpg', alt: { fr: 'Stalagmites blanches dans l’obscurité de la grotte', en: 'White stalagmites in the dark of the cave' } },
+    { src: 'fun/plongee-cenote/cenote-5.jpg', alt: { fr: 'Plafond de la grotte et lumière venant d’une ouverture', en: 'Cave ceiling and light from an opening' } },
+    { src: 'fun/plongee-cenote/cenote-6.jpg', alt: { fr: 'Galerie noyée éclairée à la lampe', en: 'Flooded passage lit by torch' } },
+    { src: 'fun/plongee-cenote/cenote-7.jpg', alt: { fr: 'Colonne de calcaire dans la galerie', en: 'A limestone column in the passage' } },
+    { src: 'fun/plongee-cenote/cenote-8.jpg', alt: { fr: 'Un plongeur s’éloigne dans le noir', en: 'A diver swimming off into the dark' } },
+    { src: 'fun/plongee-cenote/cenote-9.jpg', alt: { fr: 'Stalactites éclairées par la lampe', en: 'Stalactites lit by the torch' } },
+    { src: 'fun/plongee-cenote/cenote-10.jpg', alt: { fr: 'Grande colonne de calcite', en: 'A tall calcite column' } },
+    { src: 'fun/plongee-cenote/cenote-11.jpg', alt: { fr: 'Plongeur dans une ouverture de la voûte', en: 'Diver in an opening of the cave roof' } },
+    { src: 'fun/plongee-cenote/cenote-12.jpg', alt: { fr: 'Détail du matériel et tuyaux jaunes devant la roche', en: 'Gear and yellow hoses in front of the rock' } },
+  ].map((p) => ({ src: p.src, alt: p.alt[lang] })),
+};
+
 // Parapente : photos et vidéo dans public/fun/parapente/.
 const para = {
   title: { fr: 'Parapente au Mont Bouquet', en: 'Paragliding at Mont Bouquet' }[lang],
@@ -114,6 +134,20 @@ const para = {
       <p class="mt-1 text-sm text-muted">{dive.sub}</p>
       <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {dive.photos.map((p) => (
+          <li>
+            <a href={asset(p.src)} class="block overflow-hidden rounded-xl border border-line">
+              <img src={asset(p.src)} alt={p.alt} class="aspect-[4/3] w-full object-cover" loading="lazy" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="card-box p-6" aria-labelledby="cenote">
+      <h2 id="cenote" class="text-xl font-semibold">🤿 {cenote.title}</h2>
+      <p class="mt-1 text-sm text-muted">{cenote.sub}</p>
+      <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {cenote.photos.map((p) => (
           <li>
             <a href={asset(p.src)} class="block overflow-hidden rounded-xl border border-line">
               <img src={asset(p.src)} alt={p.alt} class="aspect-[4/3] w-full object-cover" loading="lazy" />
