@@ -12,12 +12,30 @@ const on = Boolean(SITE.analytics.goatcounter);
 const wall = Boolean(SITE.guestbook.formUrl);
 ---
 
-<Base lang={lang} path="privacy/" title={t(lang, 'footer.privacy')} indexed={false}>
-  <PageTitle title={t(lang, 'footer.privacy')} />
+<Base lang={lang} path="privacy/" title={lang === 'fr' ? 'Mentions légales et confidentialité' : 'Legal notice and privacy'} indexed={false}>
+  <PageTitle title={lang === 'fr' ? 'Mentions légales et confidentialité' : 'Legal notice and privacy'} />
   <div class="wrap py-8">
     {
       lang === 'fr' ? (
         <article class="prose prose-lg max-w-[68ch]">
+          <h2>Mentions légales</h2>
+          <p>
+            <strong>Éditeur et directeur de la publication :</strong> {SITE.name}, personne physique, à titre non professionnel. Conformément à
+            l'article 6 de la loi pour la confiance dans l'économie numérique, mon identité est communiquée à l'hébergeur, qui la tient à
+            disposition de l'autorité judiciaire.
+          </p>
+          <p>
+            <strong>Hébergeur :</strong> GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis
+            (<a href="https://pages.github.com" rel="noopener">GitHub Pages</a>).
+          </p>
+          <p>
+            <strong>Contact :</strong> via le mur d'expression de ce site{SITE.links.email ? <> ou par courriel : <a href={`mailto:${SITE.links.email}`}>{SITE.links.email}</a></> : ''}.
+          </p>
+          <p>
+            <strong>Propriété intellectuelle :</strong> sauf mention contraire, les textes et photographies sont de moi ; merci de me demander
+            avant toute réutilisation. Les marques et logos cités appartiennent à leurs propriétaires.
+          </p>
+          <h2>Confidentialité</h2>
           <p>Ce site ne dépose aucun cookie et ne collecte aucune donnée personnelle de façon identifiable.</p>
           {on ? (
             <>
@@ -46,6 +64,23 @@ const wall = Boolean(SITE.guestbook.formUrl);
         </article>
       ) : (
         <article class="prose prose-lg max-w-[68ch]">
+          <h2>Legal notice</h2>
+          <p>
+            <strong>Publisher:</strong> {SITE.name}, an individual, on a non-professional basis. As allowed by article 6 of the French law on trust
+            in the digital economy, my identity has been provided to the host, who keeps it available to the judicial authorities.
+          </p>
+          <p>
+            <strong>Host:</strong> GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA
+            (<a href="https://pages.github.com" rel="noopener">GitHub Pages</a>).
+          </p>
+          <p>
+            <strong>Contact:</strong> through this site's guest wall{SITE.links.email ? <> or by email: <a href={`mailto:${SITE.links.email}`}>{SITE.links.email}</a></> : ''}.
+          </p>
+          <p>
+            <strong>Intellectual property:</strong> unless stated otherwise, texts and photographs are mine; please ask before reusing them.
+            Trademarks and logos mentioned belong to their owners.
+          </p>
+          <h2>Privacy</h2>
           <p>This site sets no cookies and does not collect personally identifiable data.</p>
           {on ? (
             <>
