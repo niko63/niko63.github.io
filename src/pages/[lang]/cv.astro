@@ -49,6 +49,13 @@ const degrees = [
     detail: fr ? 'Contribution au développement d’une méthodologie pour l’interopérabilité des entreprises (soutenue en 2007).' : 'Contribution to the development of a methodology for enterprise interoperability (defended in 2007).',
     link: href(lang, 'work/research/these'),
   },
+  {
+    when: '2003',
+    title: fr ? 'DEA Automatique, Productique, Signal et Image' : 'DEA (postgraduate degree) in Control, Production Engineering, Signal and Image',
+    where: fr ? 'Université Bordeaux 1' : 'University of Bordeaux 1',
+    detail: '',
+    link: '',
+  },
 ];
 
 const sections = [
@@ -83,6 +90,17 @@ const sections = [
         </section>
       ))
     }
+    <section aria-labelledby="teaching">
+      <h2 id="teaching" class="text-2xl font-semibold">{fr ? 'Enseignement' : 'Teaching'}</h2>
+      <ul class="mt-3 list-disc space-y-1 pl-6">
+        {
+          (fr
+            ? ['Ingénierie système et ingénierie des exigences', 'Modélisation des processus métier', 'Pilotage des processus', 'Automatisation et orchestration des processus']
+            : ['Systems engineering and requirements engineering', 'Business process modelling', 'Process steering', 'Process automation and orchestration']
+          ).map((x) => <li>{x}</li>)
+        }
+      </ul>
+    </section>
     <section aria-labelledby="more">
       <h2 id="more" class="text-2xl font-semibold">{fr ? 'Pour aller plus loin' : 'Going further'}</h2>
       <ul class="mt-3 list-disc space-y-1 pl-6">
