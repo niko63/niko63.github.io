@@ -4,7 +4,7 @@
   "scripts": {
     "dev": "astro dev",
     "check": "astro check",
-    "build": "astro check && astro build && pagefind --site dist",
+    "build": "astro check && astro build && node scripts/thumbs.mjs && pagefind --site dist",
     "preview": "astro preview",
     "nouveau": "node scripts/nouveau.mjs"
   },

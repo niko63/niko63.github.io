@@ -211,6 +211,19 @@ a.card:hover {
   font-weight: 600;
 }
 
+/* Type de support : une teinte par type (cours, TD, TP) */
+.chip.chip-cours { background: color-mix(in srgb, #2563eb 16%, transparent); color: #1d4ed8; }
+.chip.chip-td { background: color-mix(in srgb, #16a34a 16%, transparent); color: #15803d; }
+.chip.chip-tp { background: color-mix(in srgb, #ea580c 16%, transparent); color: #c2410c; }
+:root[data-theme='dark'] .chip.chip-cours { color: #93c5fd; }
+:root[data-theme='dark'] .chip.chip-td { color: #86efac; }
+:root[data-theme='dark'] .chip.chip-tp { color: #fdba74; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .chip.chip-cours { color: #93c5fd; }
+  :root:not([data-theme='light']) .chip.chip-td { color: #86efac; }
+  :root:not([data-theme='light']) .chip.chip-tp { color: #fdba74; }
+}
+
 /* Interface Pagefind (recherche) branchée sur le thème */
 .pagefind-ui {
   --pagefind-ui-primary: var(--accent);

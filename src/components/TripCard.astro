@@ -1,5 +1,5 @@
 ---
-import { asset } from '../i18n/ui';
+import { asset, thumb } from '../i18n/ui';
 import Flag from './Flag.astro';
 interface Props {
   href: string;
@@ -15,7 +15,7 @@ const { href, title, kicker, text, cover, emoji = '🌍' } = Astro.props;
 <a href={href} class="card block h-full overflow-hidden">
   {
     cover ? (
-      <img src={asset(cover)} alt="" class="h-40 w-full object-cover" loading="lazy" />
+      <img src={thumb(cover)} alt="" class="h-40 w-full object-cover" loading="lazy" decoding="async" onerror={`this.onerror=null;this.src='${asset(cover)}'`} />
     ) : (
       <div class="grid h-40 place-items-center bg-accent-soft text-5xl" aria-hidden="true"><Flag emoji={emoji} /></div>
     )

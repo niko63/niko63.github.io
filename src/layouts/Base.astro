@@ -43,9 +43,14 @@ const canonical = new URL(alt(lang), Astro.site);
     <meta property="og:image" content={new URL(asset('portrait.jpg'), Astro.site)} />
     <meta name="twitter:card" content="summary" />
     <meta name="color-scheme" content="light dark" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://*.goatcounter.com; worker-src 'self' blob:; frame-src https://docs.google.com; form-action 'self' https://docs.google.com; base-uri 'self'; object-src 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     {
       SITE.analytics.goatcounter && (
-        <script is:inline async data-goatcounter={`https://${SITE.analytics.goatcounter}.goatcounter.com/count`} src="//gc.zgo.at/count.js"></script>
+        <script is:inline async data-goatcounter={`https://${SITE.analytics.goatcounter}.goatcounter.com/count`} src="https://gc.zgo.at/count.js"></script>
       )
     }
     <!-- Applique le thème choisi avant l'affichage (évite le « flash » blanc). -->

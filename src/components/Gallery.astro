@@ -1,5 +1,5 @@
 ---
-import { asset, pick, t } from '../i18n/ui';
+import { asset, pick, t, thumb } from '../i18n/ui';
 import type { Lang } from '../config';
 interface Props {
   lang: Lang;
@@ -16,7 +16,7 @@ const { lang, photos } = Astro.props;
         {photos.map((p) => (
           <li>
             <a href={asset(p.src)} class="block overflow-hidden rounded-xl border border-line">
-              <img src={asset(p.src)} alt={pick(p, 'alt', lang)} class="aspect-[4/3] w-full object-cover" loading="lazy" />
+              <img src={thumb(p.src)} alt={pick(p, 'alt', lang)} class="aspect-[4/3] w-full object-cover" loading="lazy" decoding="async" onerror={`this.onerror=null;this.src='${asset(p.src)}'`} />
             </a>
           </li>
         ))}

@@ -228,6 +228,11 @@ export function href(lang: Lang, path = ''): string {
 }
 
 /** URL d'un fichier public (PDF, image) en tenant compte du dossier de base. */
+/** Vignette générée au build (scripts/thumbs.mjs) pour les photos de voyage ; sinon l'image d'origine. */
+export function thumb(path: string): string {
+  return /^\/?voyages\/.+\.jpe?g$/i.test(path) ? asset(path.replace(/\.jpe?g$/i, '.thumb.jpg')) : asset(path);
+}
+
 export function asset(path: string): string {
   if (/^https?:\/\//.test(path)) return path;
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
