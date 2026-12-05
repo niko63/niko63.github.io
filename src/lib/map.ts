@@ -60,4 +60,5 @@ export const regions = [
   { key: 'map.europe', view: box(-12, 34, 30, 58) },
   { key: 'map.na', view: box(-128, 14, -64, 50) },
   { key: 'map.afme', view: box(-12, 8, 50, 42) },
+  { key: 'map.asia', view: box(30, 2, 148, 50) },
 ] as const;
