@@ -18,7 +18,7 @@ fact_en: "Japan sits on the Pacific Ring of Fire and has around 110 active volca
 # when: "Été 2019"
 # summary: "Une phrase sur ton voyage."
 # summary_en: "One sentence about your trip."
-# cover: "/voyages/japon/cover.jpg"
+cover: "/voyages/japon/cover.jpg"
 # gallery:
 #   - { src: "/voyages/japon/photo-1.jpg", alt: "Description de la photo", alt_en: "Photo description" }
 ---
