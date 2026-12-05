@@ -37,7 +37,7 @@ const fact = pick(d, 'fact', lang);
 const story = pick(d, 'story', lang);
 ---
 
-<Base lang={lang} path={`travel/${entry.id}/`} title={pick(d, 'title', lang)} description={pick(d, 'summary', lang) || pick(d, 'intro', lang) || (lang === 'fr' ? `Mes voyages en ${pick(d, 'title', lang)}, avec quelques repères et des photos.` : `My trips to ${pick(d, 'title', lang)}, with a few key facts and photos.`)}>
+<Base lang={lang} image={d.cover || undefined} path={`travel/${entry.id}/`} title={pick(d, 'title', lang)} description={pick(d, 'summary', lang) || pick(d, 'intro', lang) || (lang === 'fr' ? `Mes voyages en ${pick(d, 'title', lang)}, avec quelques repères et des photos.` : `My trips to ${pick(d, 'title', lang)}, with a few key facts and photos.`)}>
   <div class="wrap pt-8">
     <a href={href(lang, 'travel')} class="text-sm text-muted hover:text-accent">{t(lang, 'travel.back')}</a>
   </div>

@@ -20,7 +20,7 @@ const country = (await getPays()).find((p) => p.id === d.pays.id);
 const hasBody = Boolean(entry.body?.trim());
 ---
 
-<Base lang={lang} path={`travel/stay/${entry.id}/`} title={pick(d, 'title', lang)} description={pick(d, 'summary', lang) || (lang === 'fr' ? `Mon séjour à ${pick(d, 'title', lang)}${country ? ` (${pick(country.data, 'title', lang)})` : ''}, en photos.` : `My stay in ${pick(d, 'title', lang)}${country ? ` (${pick(country.data, 'title', lang)})` : ''}, in photos.`)}>
+<Base lang={lang} image={d.cover || undefined} path={`travel/stay/${entry.id}/`} title={pick(d, 'title', lang)} description={pick(d, 'summary', lang) || (lang === 'fr' ? `Mon séjour à ${pick(d, 'title', lang)}${country ? ` (${pick(country.data, 'title', lang)})` : ''}, en photos.` : `My stay in ${pick(d, 'title', lang)}${country ? ` (${pick(country.data, 'title', lang)})` : ''}, in photos.`)}>
   <div class="wrap pt-8">
     <a href={href(lang, `travel/${d.pays.id}`)} class="text-sm text-muted hover:text-accent">{t(lang, 'travel.backCountry')}</a>
   </div>

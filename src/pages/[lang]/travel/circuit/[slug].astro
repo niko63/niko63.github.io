@@ -21,7 +21,7 @@ const countries = d.pays.map((r) => all.find((p) => p.id === r.id)).filter((p) =
 const hasBody = Boolean(entry.body?.trim());
 ---
 
-<Base lang={lang} path={`travel/circuit/${entry.id}/`} title={pick(d, 'title', lang)} description={pick(d, 'summary', lang) || (lang === 'fr' ? `Circuit ${pick(d, 'title', lang)}, étapes et photos.` : `${pick(d, 'title', lang)} road trip, stops and photos.`)}>
+<Base lang={lang} image={d.cover || undefined} path={`travel/circuit/${entry.id}/`} title={pick(d, 'title', lang)} description={pick(d, 'summary', lang) || (lang === 'fr' ? `Circuit ${pick(d, 'title', lang)}, étapes et photos.` : `${pick(d, 'title', lang)} road trip, stops and photos.`)}>
   <div class="wrap pt-8">
     <a href={href(lang, 'travel')} class="text-sm text-muted hover:text-accent">{t(lang, 'travel.back')}</a>
   </div>

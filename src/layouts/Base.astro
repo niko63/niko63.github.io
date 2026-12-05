@@ -14,9 +14,11 @@ interface Props {
   path?: string;
   /** Mettre à false pour exclure la page de la recherche. */
   indexed?: boolean;
+  /** Image de partage (chemin du site, ex. « /voyages/berlin/cover.jpg »). Par défaut : le portrait. */
+  image?: string;
 }
 
-const { lang, title, description, path = '', indexed = true } = Astro.props;
+const { lang, title, description, path = '', indexed = true, image } = Astro.props;
 const fullTitle = title ? `${title} · ${SITE.name}` : SITE.name;
 const desc = description || SITE.tagline[lang];
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -40,8 +42,8 @@ const canonical = new URL(alt(lang), Astro.site);
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={desc} />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content={new URL(asset('portrait.jpg'), Astro.site)} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={new URL(asset(image || 'portrait.jpg'), Astro.site)} />
+    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
     <meta name="color-scheme" content="light dark" />
     <meta
       http-equiv="Content-Security-Policy"
