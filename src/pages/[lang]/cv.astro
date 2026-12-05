@@ -31,7 +31,7 @@ const positions: Item[] = [
     when: '2012 – 2024',
     title: L('Maître-assistant', 'Assistant professor (maître-assistant)'),
     where: L('IMT Mines Alès, CERIS (équipe ISOAR)', 'IMT Mines Alès, CERIS (ISOAR team)'),
-    detail: L('8 thèses encadrées dont 4 soutenues ; 2 thèses rapportées, 2 jurys en tant qu’examinateur.', '8 PhD theses supervised, 4 of them defended; 2 theses reviewed, 2 juries as examiner.'),
+    detail: L('8 thèses encadrées dont 4 soutenues ; participation à des jurys de thèse (rapporteur, examinateur, président).', '8 PhD theses supervised, 4 of them defended; member of PhD juries (reviewer, examiner, chair).'),
   },
   {
     when: '2009 – 2012',
@@ -103,6 +103,17 @@ const phd: Item[] = [
   { when: '2008 – 2011', title: 'Contribution au développement de l’interopérabilité en entreprise : vers une approche de détection de problèmes d’interopérabilité dans des processus collaboratifs', where: L('Sihem Mallek · encadrant de proximité · thèse École', 'Sihem Mallek · day-to-day supervisor · school-funded thesis') },
 ];
 
+const juries: Item[] = [
+  {
+    when: '2026',
+    title: 'Clarissa Gregory',
+    where: L('IMT Mines Alès · président du jury', 'IMT Mines Alès · jury chair'),
+    detail: L('Méthodologie outillée, fondée sur les données, l’information et la connaissance, pour la vérification et la validation précoces en ingénierie système.', 'Tool-supported methodology, based on data, information and knowledge, for early verification and validation in systems engineering.'),
+  },
+  { when: '2025', title: 'Zeeshan Ali', where: L('Université de Bordeaux (IMS) · rapporteur et président du jury', 'University of Bordeaux (IMS) · reviewer and jury chair') },
+  { when: '', title: 'Joseph Jabbour', where: L('Université de Lille · président du jury', 'University of Lille · jury chair') },
+];
+
 const projects: { name: string; when: string; note?: string }[] = [
   { name: 'SMALLDERS (PRIMA-MED)', when: '2022 – 2025' },
   { name: 'OneWAY (DGAC)', when: '2021 – 2022' },
@@ -135,6 +146,7 @@ const sections: { id: string; h: string; items: Item[]; note?: string }[] = [
   { id: 'teaching', h: L('Enseignement et responsabilités', 'Teaching and responsibilities'), items: teaching, note: L('À IMT Mines Alès.', 'At IMT Mines Alès.') },
   { id: 'international', h: L('Interventions internationales et expertise', 'International teaching and expertise'), items: international },
   { id: 'phd', h: L('Doctorants encadrés', 'PhD students supervised'), items: phd },
+  { id: 'juries', h: L('Jurys de thèse', 'PhD juries'), items: juries, note: L('Depuis 2024.', 'Since 2024.') },
 ];
 const link = 'text-accent underline-offset-4 hover:underline';
 ---
